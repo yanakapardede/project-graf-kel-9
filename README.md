@@ -12,7 +12,7 @@ Model yang dikembangkan bertujuan memprediksi nilai **readiness pada hari beriku
 
 ## Identitas Kelompok
 
-Proyek ini disusun untuk memenuhi tugas mata kuliah Graf Sains Data pada Program Studi S1 Sains Data, Fakultas Matematika dan Ilmu Pengetahuan Alam, Universitas Negeri Surabaya.
+Proyek ini disusun untuk memenuhi ujian akhir semester mata kuliah Graf Sains Data pada Program Studi S1 Sains Data, Fakultas Matematika dan Ilmu Pengetahuan Alam, Universitas Negeri Surabaya.
 
 ### Anggota Kelompok 9
 
